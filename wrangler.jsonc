@@ -9,5 +9,9 @@
     "not_found_handling": "404-page",
     "binding": "ASSETS",
     "run_worker_first": true
-  }
+  },
+  "routes": [
+    { "pattern": "markdown-viewer.net", "custom_domain": true },
+    { "pattern": "www.markdown-viewer.net", "custom_domain": true }
+  ]
 }
