@@ -1,0 +1,13 @@
+{
+  // markdown-viewer.net を Cloudflare で配る（GitHub Pages では安全のヘッダーを付けられないため・ISSUE-946 / ISSUE-S0096）
+  // 組み立て: npm run build → npx wrangler deploy
+  "name": "markdown-viewer",
+  "compatibility_date": "2026-10-01",
+  "main": "./edge/secure_static.js",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
+}
